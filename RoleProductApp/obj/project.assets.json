@@ -4966,4 +4966,10 @@
           },
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
-        
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
